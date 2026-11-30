@@ -1,7 +1,14 @@
+# Entornos y secretos
 venv/
+.env
+
+# Python
 __pycache__/
 *.py[cod]
+
+# Base de datos local
 db.sqlite3
-.env
+
+# Archivos generados
 staticfiles/
 media/
